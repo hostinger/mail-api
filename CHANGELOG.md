@@ -1,3 +1,19 @@
+## v1.5.0 - 2026-12-09
+
+# API Changelog 1.4.0 vs. 1.5.0
+
+
+## API Changes
+
+### POST /api/v1/mailboxes/{mailboxResourceId}/send
+-  added the non-success response with the status `429`
+
+
+
+
+
+
+
 ## v1.4.0 - 2026-11-24
 
 # API Changelog 1.3.0 vs. 1.4.0
