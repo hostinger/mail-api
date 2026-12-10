@@ -1,3 +1,23 @@
+## v1.6.0 - 2026-12-10
+
+# API Changelog 1.5.0 vs. 1.6.0
+
+
+## API Changes
+
+### POST /api/v1/mailboxes/{mailboxResourceId}/drafts
+-  endpoint added
+
+
+### PUT /api/v1/mailboxes/{mailboxResourceId}/drafts/{uid}
+-  endpoint added
+
+
+
+
+
+
+
 ## v1.5.0 - 2026-12-09
 
 # API Changelog 1.4.0 vs. 1.5.0
